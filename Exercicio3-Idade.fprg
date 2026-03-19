@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="media das notas"/>
+        <attribute name="authors" value="Usuario"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-19 02:43:42 "/>
+        <attribute name="created" value="VXN1YXJpbztERVNLVE9QLUUzNTBEUUc7MjAyNi0wMy0xODsiMDc6Mjc6MzkgIjsyOTcz"/>
+        <attribute name="edited" value="VXN1YXJpbztERVNLVE9QLUUzNTBEUUc7MjAyNi0wMy0xODsiMDk6MTI6MDkgIjszOzMwNzY="/>
+        <attribute name="edited" value="STFEMzU7RUNGUDUwN0QxMjYzNTk3OzIwMjYtMDMtMTk7IjAyOjQzOjQyICI7MTsyNDc0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Qual &#233; a sua idade? &quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &gt;= 18">
+                <then>
+                    <output expression="&quot;Voc&#234; &#233; maior de idade&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Voc&#234; &#233; menor de idade&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="media das notas"/>
+        <attribute name="authors" value="Usuario"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-19 02:47:37 "/>
+        <attribute name="created" value="VXN1YXJpbztERVNLVE9QLUUzNTBEUUc7MjAyNi0wMy0xODsiMDc6Mjc6MzkgIjsyOTcz"/>
+        <attribute name="edited" value="VXN1YXJpbztERVNLVE9QLUUzNTBEUUc7MjAyNi0wMy0xODsiMDk6MDc6MzAgIjsxOzMwNzI="/>
+        <attribute name="edited" value="STFEMzU7RUNGUDUwN0QxMjYzNTk3OzIwMjYtMDMtMTk7IjAyOjQ1OjEwICI7MTtVc3VhcmlvO0RFU0tUT1AtRTM1MERRRzsyMDI2LTAzLTE4OyIwNzoyNzozOSAiO3NvbWEgZG9zIG51bWVyb3MuZnByZzs3NjM4"/>
+        <attribute name="edited" value="STFEMzU7RUNGUDUwN0QxMjYzNTk3OzIwMjYtMDMtMTk7IjAyOjQ3OjM3ICI7MjsyNDgz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota1" type="Real" array="False" size=""/>
+            <declare name="nota2" type="Real" array="False" size=""/>
+            <declare name="media" type="Real" array="False" size=""/>
+            <output expression="&quot;Escreva a primeira nota&quot;" newline="True"/>
+            <input variable="nota1"/>
+            <output expression="&quot;Agora escreva a sua outra nota&quot;" newline="True"/>
+            <input variable="nota2"/>
+            <assign variable="media" expression="(nota1 + nota2) /2"/>
+            <output expression="&quot;A sua media &#233; &quot; &amp; media" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
